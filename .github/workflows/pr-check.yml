@@ -38,7 +38,7 @@ jobs:
         run: |
           set -euo pipefail
           gh auth setup-git --hostname github.com
-          uv tool install "git+https://github.com/ecmwf-ifs/prtk.git"
+          uv tool install "git+https://github.com/ecmwf-ifs/prtk.git@v0"
 
       - name: Run prtk checks
         env:
